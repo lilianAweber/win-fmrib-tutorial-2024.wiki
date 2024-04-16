@@ -4,14 +4,14 @@ Introduction
 Welcome to the wiki page of our repository! This wiki serves as a central hub for documentation, guidelines, and resources related to our project. Whether you're a contributor, researcher, or newcomer, this wiki is designed to help you navigate and understand our project better.
 Table of Contents
 
-    [About the Project]()
-    [Getting Started]()
-    [Contributing Guidelines]()
-    [Data Description]()
-    [Code Overview]()
-    [License Information]()
-    [Ethical Considerations]()
-    [Contact Information]()
+[About the Project]()
+[Getting Started]()
+[Contributing Guidelines]()
+[Data Description]()
+[Code Overview]()
+[License Information]()
+[Ethical Considerations]()
+[Contact Information]()
 
 About the Project
 
@@ -42,6 +42,4 @@ We are committed to upholding ethical standards in our project. We adhere to [br
 Contact Information
 
 For any questions, suggestions, or concerns regarding our project, feel free to reach out to us:
-
-    Project Owner Name
-    Collaborator Name
+Open Science Ambassadors - open@win.ox.ac.uk 
