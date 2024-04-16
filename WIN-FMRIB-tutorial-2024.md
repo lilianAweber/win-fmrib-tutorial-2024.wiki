@@ -4,9 +4,9 @@ Introduction
 Welcome to the wiki page of our repository! This wiki serves as a central hub for documentation, guidelines, and resources related to our project. Whether you're a contributor, researcher, or newcomer, this wiki is designed to help you navigate and understand our project better.
 Table of Contents
 
-[About the Project]()
-[Getting Started]()
-[Contributing Guidelines]()
+[About the Project]();
+[Getting Started]();
+[Contributing Guidelines]();
 [Data Description]()
 [Code Overview]()
 [License Information]()
